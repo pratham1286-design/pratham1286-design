@@ -51,7 +51,7 @@
 | 🍔 [Menu-Manager](https://github.com/pratham1286-design/Menu-Manager) | Menus of every LPU food court, laid out like printed menu cards, with search (group project, I wrote the JavaScript) | HTML · CSS · JS |
 | 📚 [studymanager](https://github.com/pratham1286-design/studymanager) | Study Buddy: add subjects and tasks and keep your study list in one place | HTML · CSS · JS |
 | 🏋️ [FitTrack-Pro](https://github.com/pratham1286-design/FitTrack-Pro) | Personal fitness manager: profile, workouts, nutrition, fitness tools and an analytics dashboard | Python · CSV |
-| ✅ [ToDo-List](https://github.com/pratham1286-design/ToDo-List) | Command-line to-do app with user profiles, tasks and reports saved to CSV | Python |
+| ✅ [ToDo-List](https://github.com/pratham1286-design/ToDo-List) | Command-line to-do app with user profiles and tasks with deadlines, saved to CSV | Python |
 | 🚗 [campusgo3vscode](https://github.com/pratham1286-design/campusgo3vscode) | First prototype of CampusGo with maps, route preview and a ride safety flow | JS · Vite · Leaflet |
 | 🧑‍💻 [PracticePorto1](https://github.com/pratham1286-design/PracticePorto1) | My first personal portfolio page | HTML |
 
